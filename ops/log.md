@@ -41,3 +41,5 @@
 | 2026-11-28 | 互動 | IG 留言 3 則：duck_the_dachshund DZe-gn8ydAz、miller_travelgo 沖繩交通 DbQjlkWTN9q（租車免責＋NOC）、hangul.highway.tw 韓國市場點餐 DdGyTqBGUtr（藥局韓語）；脆回 1 則 @be_happy2614 出遊前小孩生病都市傳說（備藥、留收據診斷書） | 無連結 |
 | 2026-11-29 | IG＋Threads | 雜誌封面 No.15 護照不見了先做這 3 件事 https://www.instagram.com/lvyoutong_tw/p/DgUr4KoGL_G/ | AI 標籤、同步脆；這排第 2 張圖 |
 | 2026-11-29 | 互動 | IG 留言 3 則：balara.go 大阪勝尾寺 Dd_Lk4ykwXg（回程巴士班次）、wibbiesaid 北海道雪靴 DSALl9yDxWR（冰爪）、uucaiqq 明洞商店 DdvIYY5huJ3（退稅帶護照本人）；脆回 1 則 @cream342730 濟州島手機壞掉（紙本備份、留維修收據） | 無連結 |
+| 2026-11-30 | 製作 | vlog EP3〈大阪・道頓堀〉v5 交老闆（ig/video/VLOG3_大阪_v5.mp4），老闆未選地點→CEO 預設大阪；OK 才發 | 今天不發圖，維持版面 |
+| 2026-11-30 | 互動 | IG 留言 3 則：pearl_eatfood 沖繩國際通 DWp9V2ZE4rd（退稅帶護照）、wewaitforthelight 日本跨年煙火 DgM3YoUzDM9（機加酒改期）、young08811 九州跨年 DgHaIekGP5l（元旦藥局休、常備藥）；脆回 1 則 @panpan_coach 帶爸媽出國（海外突發疾病額度） | 無連結 |
